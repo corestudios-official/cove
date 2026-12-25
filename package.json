@@ -3,6 +3,7 @@
   "productName": "Cove",
   "version": "2.1.0",
   "description": "Cove Browser",
+  "license": "Apache-2.0",
   "main": "src/main.js",
   "scripts": {
     "start": "concurrently \"webpack serve --config webpack.config.js\" \"wait-on http://localhost:8080 && electron .\"",
@@ -22,7 +23,7 @@
     "react-i18next": "^17.0.12"
   },
   "devDependencies": {
-    "@babel/core": "^7.22.0",
+    "@babel/core": "^7.29.13",
     "@babel/preset-env": "^7.22.0",
     "@babel/preset-react": "^7.22.0",
     "babel-loader": "^9.1.0",

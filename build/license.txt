@@ -14,14 +14,7 @@ Cove Browser is a free, open-source desktop web browser built for Windows. It is
 
 3. License to Use
 
-We grant you a non-exclusive, non-transferable, revocable license to use Cove Browser on your personal device for lawful purposes, subject to these Terms.
-
-You may not:
-- Reverse engineer, decompile, or modify the Application for the purpose of creating a competing product without attribution
-- Redistribute modified versions of the Application without clearly stating that it has been modified from the original
-- Use the Application for any unlawful purpose or in violation of any applicable laws or regulations
-
-As Cove Browser is open-source, contributions, forks, and modifications are otherwise welcome under the terms of the applicable open-source license (MIT License).
+Cove Browser 2.1.0 and later is open-source under the Apache License 2.0. You may use, copy, modify and distribute it under that license. Modified versions must state that they have been changed. The Cove name and logo are not covered by this license and may not be used for modified versions without our permission. You must not use the Application for any unlawful purpose. We do not currently accept code contributions.
 
 4. User Accounts
 
@@ -56,7 +49,7 @@ Cove Browser is a web browser. The websites and content you access through it ar
 
 8. Open Source and Attribution
 
-Cove Browser is built on Electron and other open-source technologies. Their respective licenses apply to those components. Cove Browser itself is released under the MIT License.
+Cove Browser is built on Electron and other open-source technologies. Their respective licenses apply to those components. Cove Browser is released under the Apache License 2.0, as described in section 3.
 
 9. Disclaimer of Warranties
 
