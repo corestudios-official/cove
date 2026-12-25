@@ -95,6 +95,15 @@ html, body, #root {
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
+
+/* Electron 45 (Chromium 156) made -webkit-app-region inherited: every box now
+   sends a drag-region rect in DOM order, last-wins, which covered the sidebar
+   resize handle's no-drag hole. `initial` sends no region, restoring the old
+   behaviour where only explicitly-tagged elements participate. Do NOT use
+   `none` here — it computes to no-drag and would disable window dragging. */
+*, ::before, ::after {
+  -webkit-app-region: initial;
+}
 button { font-family: inherit; cursor: pointer; border: none; background: none; }
 input { font-family: inherit; }
 
